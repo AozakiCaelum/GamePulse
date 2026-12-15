@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>게임펄스 · GamePulse</title>
+<link rel="icon" href="assets/pulse48.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<!--symbols-->
+<header>
+  <div class="bar">
+    <img id="logo" width="38" height="38" alt="" src="assets/pulse48.png">
+    <h1 id="brand">게임펄스</h1>
+    <div class="state"><span id="mode"></span><span id="status" aria-live="polite"></span></div>
+    <button class="square" id="refresh"><svg class="glyph"><use href="#i-refresh"/></svg></button>
+    <button class="square" id="gear"><svg class="glyph"><use href="#i-gear"/></svg></button>
+  </div>
+</header>
+<div id="layout">
+  <aside><div class="railhead"><h2 id="rail-title"></h2><span id="total"></span></div>
+    <nav id="rail"></nav>
+  </aside>
+  <main>
+    <div id="empty" hidden></div>
+    <article id="game">
+      <div class="gamehead"><div id="portrait"></div><div><h2 id="game-name"></h2><p id="subtitle"></p></div><span id="zone"></span></div>
+      <section id="schedules"></section><p class="pick-time" id="rc-warning" hidden></p>
+      <section class="picks" id="picks"></section>
+      <section class="codes-panel" id="code-panel">
+        <div class="section-title"><h3 id="codes-title"></h3><span id="count"></span><button id="fold"></button></div>
+        <div id="code-body"><p id="disclaimer"></p><ul id="codes" tabindex="0"></ul><p id="tip"></p></div>
+      </section>
+    </article>
+    <footer><a id="contact" rel="noopener noreferrer" target="_blank"><svg class="glyph"><use href="#i-mail"/></svg><span></span></a><a id="arca" rel="noopener noreferrer" target="_blank" hidden></a></footer>
+  </main>
+</div>
+<dialog id="settings" aria-labelledby="settings-title">
+  <div class="bar"><h2 id="settings-title"></h2><button id="close" class="square">×</button></div>
+  <div id="fields"></div>
+</dialog>
+<div id="notice" role="status" hidden></div>
+<script defer src="app.js"></script>
+</body></html>

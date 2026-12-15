@@ -1,0 +1,91 @@
+{
+  "codes": [
+    {
+      "code": "AZPR1126",
+      "kind": "general",
+      "region": "ja",
+      "ends": "2027-11-26T14:59:00.000Z"
+    }
+  ],
+  "expired": [],
+  "events": [
+    {
+      "source": "https://azurpromilia.nexon.com/news/notice/3604485",
+      "region": "ko",
+      "kind": "version",
+      "version": "maintenance",
+      "at": "2026-12-17T03:00:00.000Z",
+      "maintenance": true
+    }
+  ],
+  "pickups": [
+    {
+      "source": "https://azurpromilia.nexon.com/news/notice/3604485",
+      "server": false,
+      "region": "ko",
+      "starts": "2026-12-17T00:00:00+09:00",
+      "startDay": "2026-12-17",
+      "reviewBy": "2026-12-17T15:00:00.000Z",
+      "characters": [
+        {
+          "names": {
+            "ko": "미나모토 치요"
+          },
+          "image": "https://azurpromilia-web.dn.nexoncdn.co.kr/home_73685DA/main/character/thumb_minamoto-chiyo.png",
+          "face": [
+            0.45,
+            0.465,
+            0.78
+          ]
+        },
+        {
+          "names": {
+            "ko": "노노"
+          },
+          "image": "https://dszw1qtcnsa5e.cloudfront.net/community/20260807/a8da8b1b-62ac-45d1-b1bd-960fb6b9e7e0/%EB%85%B8%EB%85%B8%EA%B0%80%EB%A1%9C%ED%98%95.png",
+          "face": [
+            0.575,
+            0.352,
+            0.104
+          ]
+        },
+        {
+          "names": {
+            "ko": "카타루"
+          },
+          "image": "https://dszw1qtcnsa5e.cloudfront.net/community/20260716/68b3c21b-20ff-4cae-bda8-7ef9fb32cad9/%EC%B9%B4%ED%83%80%EB%A3%A8%EA%B0%80%EB%A1%9C.png",
+          "face": [
+            0.57,
+            0.237,
+            0.113
+          ]
+        }
+      ]
+    }
+  ],
+  "snapshot": "2026-12-14T07:25:24.359Z",
+  "health": {
+    "codes": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    },
+    "livestream": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    },
+    "version": {
+      "state": "ok",
+      "good": "2026-12-15T02:55:55.759Z",
+      "checked": "2026-12-15T02:55:55.759Z"
+    },
+    "current": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    },
+    "next": {
+      "state": "ok",
+      "good": "2026-12-15T02:55:55.759Z",
+      "checked": "2026-12-15T02:55:55.759Z"
+    }
+  }
+}

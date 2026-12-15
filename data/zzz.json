@@ -1,0 +1,129 @@
+{
+  "codes": [
+    {
+      "code": "ZENLESSGIFT",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "RETURN2ZZZ",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "HOLLOWRUN34",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "INKSHIFT34",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "LEVELUP34",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "ZZZ34SUNBRINGER",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "ZZZHSRCOLLAB",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    }
+  ],
+  "expired": [
+    "3BRINGER1202",
+    "BEYONDTHECLOUDS",
+    "FLINTWORKS",
+    "HOLLOWRUN33",
+    "INKSHIFT33",
+    "JRNY2SKY",
+    "LEVELUP33",
+    "ROSCAELIFER0617",
+    "SUNBRINGER",
+    "SUNCHASER",
+    "ZZZ2YEAR",
+    "ZZZGRIND32",
+    "ZZZINK32",
+    "ZZZSEASON3",
+    "ZZZSTEAM",
+    "ZZZVOID32",
+    "ZZZY2ANNIV"
+  ],
+  "events": [],
+  "pickups": [
+    {
+      "source": "https://zenless.hoyoverse.com/en-us/news/167503",
+      "server": true,
+      "characters": [
+        {
+          "names": {
+            "en": "Sunbringer",
+            "ko": "태양을 가져온 자",
+            "ja": "サンブリンガー",
+            "zh": "挽昼"
+          },
+          "image": "https://fastcdn.hoyoverse.com/content-v2/nap/167503/a3ee37594118498cfa28b8579ccee7aa_6151239933051183302.jpg",
+          "face": [
+            0.737,
+            0.25,
+            0.173
+          ]
+        },
+        {
+          "names": {
+            "en": "Robin",
+            "ko": "로빈",
+            "ja": "ロビン",
+            "zh": "知更鸟"
+          },
+          "image": "https://fastcdn.hoyoverse.com/content-v2/nap/167503/6eeae8cd3b9cba2d4f86014272e6f3a9_4129592537879129799.jpg",
+          "face": [
+            0.713,
+            0.25,
+            0.196
+          ]
+        }
+      ],
+      "observed": "2026-12-14T00:00:00+09:00",
+      "ends": "2027-01-12T15:00:00+08:00"
+    }
+  ],
+  "snapshot": "2026-12-14T07:25:24.359Z",
+  "health": {
+    "codes": {
+      "state": "ok",
+      "checked": "2026-12-15T02:55:55.759Z",
+      "good": "2026-12-15T02:55:55.759Z"
+    },
+    "livestream": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    },
+    "version": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    },
+    "current": {
+      "state": "ok",
+      "checked": "2026-12-14T12:41:04.541Z",
+      "good": "2026-12-14T12:41:04.541Z"
+    },
+    "next": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GamePulse</title>
+  <link rel="stylesheet" href="popup.css">
+  <link rel="stylesheet" href="features.css">
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 4v6h-6M4 20v-6h6M5 9a7.7 7.7 0 0 1 13-2l2 3M4 14l2 3a7.7 7.7 0 0 0 13-2"/></symbol>
+    <symbol id="i-live" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1.7"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4m8.4-8.4a6 6 0 0 1 0 8.4M4.4 4.5a10.5 10.5 0 0 0 0 15m15.2-15a10.5 10.5 0 0 1 0 15"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4.6 8 7.4 4 7.4-4M12 12v8.5M8 5.3l8 4.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2.2"/><path d="M15.5 5.2V5A2 2 0 0 0 13.5 3H5.2A2.2 2.2 0 0 0 3 5.2v9a2 2 0 0 0 2 2"/></symbol>
+    <symbol id="i-go" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4 10 14M9 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.2 4.2L19 6.5"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="m12 5-7 7 7 7M5 12h15"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><path d="M9.3 4.4 10 2.5h4l.7 1.9 2 .9 2-.8 2.8 3-1.1 2 .8 2v1l-.8 2 1.1 2-2.8 3-2-.8-2 .9-.7 1.9h-4l-.7-1.9-2-.9-2 .8-2.8-3 1.1-2-.8-2v-1l.8-2-1.1-2 2.8-3 2 .8Z"/><circle cx="12" cy="12" r="3.2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m9 15 6-6M7 11 5 13a4.24 4.24 0 0 0 6 6l2-2M17 13l2-2a4.24 4.24 0 0 0-6-6l-2 2"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><g stroke="none"><rect x="0" y="3.5" width="24" height="17" rx="5" fill="#ff0033"/><path d="M10 8.2v7.6l6.5-3.8z" fill="white"/></g></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.6 19 12 7 19.4Z" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+  <header>
+    <button class="square" id="back" hidden><svg class="glyph"><use href="#i-back"/></svg></button>
+    <img id="logo" src="assets/pulse48.png" alt="">
+    <div class="heading"><h1 id="brand">게임펄스</h1><p id="status" role="status"></p></div>
+    <button class="square" id="refresh"><svg class="glyph"><use href="#i-refresh"/></svg></button>
+    <button class="square" id="gear"><svg class="glyph"><use href="#i-gear"/></svg></button>
+  </header>
+  <div id="dashboard">
+    <aside id="rail">
+      <nav id="index"></nav>
+      <button id="fold" class="text-action" type="button"></button>
+    </aside>
+    <main id="games"></main>
+  </div>
+  <main id="settings" hidden></main>
+  <footer><a id="contact" rel="noopener noreferrer" target="_blank"><svg class="glyph"><use href="#i-mail"/></svg><span></span></a><a id="arca" rel="noopener noreferrer" target="_blank" hidden></a></footer>
+  <div id="notice" role="status" aria-live="polite" hidden></div>
+  <script type="module" src="src/popup.js"></script>
+</body>
+</html>

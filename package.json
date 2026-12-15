@@ -1,0 +1,24 @@
+{
+  "name": "gamepulse",
+  "version": "2.4.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "web": "node tools/build-web.mjs",
+    "test": "npm run web && node --test tests/*.mjs",
+    "data": "node tools/build-data.mjs",
+    "verify": "npm run data && npm test",
+    "setup": "npm ci --prefix producer --ignore-scripts --no-audit --no-fund",
+    "collect": "node producer/run.mjs",
+    "watch": "node producer/run.mjs --watch",
+    "local": "node tools/local.mjs",
+    "pair": "node tools/prepare-remote.mjs",
+    "browser": "node producer/browser.mjs",
+    "verify:all": "npm run verify && node --test producer/*.test.mjs",
+    "ready": "node tools/ready.mjs",
+    "start": "node producer/start.mjs"
+  }
+}
