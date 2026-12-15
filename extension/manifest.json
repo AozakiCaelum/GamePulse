@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_appName__",
+  "short_name": "__MSG_brand__",
+  "description": "__MSG_summary__",
+  "version": "2.4.0",
+  "version_name": "2.4.0 RC3",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "storage",
+    "alarms",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "https://gachafans.com/*",
+    "https://api.kaption.one/*",
+    "https://game8.jp/*",
+    "https://gachafeed.moe/*",
+    "https://askpetitplanet.com/*",
+    "https://sg-public-api-static.hoyoverse.com/*",
+    "https://marisaimpact.com/*",
+    "https://www.youtube.com/*",
+    "https://sg-hk4e-api.hoyolab.com/*",
+    "https://sg-public-api.hoyolab.com/*",
+    "https://sg-act-public-api.hoyolab.com/*",
+    "https://bbs-api-os.hoyolab.com/*",
+    "https://www.pickupcal.com/*",
+    "https://promi.gg/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "__MSG_brand__",
+    "default_icon": {
+      "16": "assets/pulse16.png",
+      "32": "assets/pulse32.png",
+      "48": "assets/pulse48.png",
+      "128": "assets/pulse128.png"
+    }
+  },
+  "icons": {
+    "16": "assets/pulse16.png",
+    "32": "assets/pulse32.png",
+    "48": "assets/pulse48.png",
+    "128": "assets/pulse128.png"
+  },
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://upload-os-bbs.hoyolab.com https://act-webstatic.hoyoverse.com https://fastcdn.hoyoverse.com https://hw-media-cdn-mingchao.kurogame.com https://media-cdn.wutheringwaves.kurogame.cloud https://web-static.hg-cdn.com https://static.perfectworld.com https://nte.perfectworld.com https://silverpalace.elementagames.com https://azurpromilia-web.dn.nexoncdn.co.kr https://dszw1qtcnsa5e.cloudfront.net/community/; font-src 'self'; connect-src 'self' https://gachafans.com https://api.kaption.one https://game8.jp https://gachafeed.moe https://askpetitplanet.com https://sg-public-api-static.hoyoverse.com https://marisaimpact.com https://www.youtube.com https://ipwho.is https://sg-hk4e-api.hoyolab.com https://sg-public-api.hoyolab.com https://sg-act-public-api.hoyolab.com https://bbs-api-os.hoyolab.com https://www.pickupcal.com https://promi.gg; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"
+  },
+  "default_locale": "ko",
+  "optional_host_permissions": [
+    "https://ipwho.is/*"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "codes": [
+    {
+      "code": "WUTHERINGGIFT",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    }
+  ],
+  "expired": [
+    "BLOOMINGFLOWERS",
+    "CHAPTEROFTHEYEAR",
+    "ETERNALFLAME",
+    "FALLINGSANCTUM",
+    "FINDSENTINEL",
+    "HEARTOFSWORD",
+    "INTOTHEFOG",
+    "JOURNEYWELL",
+    "KEEPONSHINING",
+    "MECHANISMCITY",
+    "MECHREADY",
+    "NEWFEDERATION",
+    "REUNION",
+    "SCHOOLLIFE",
+    "SOLARISSUPERCUP",
+    "STARRYSTAGE2",
+    "THEANSWER",
+    "TRAINOFSOULS",
+    "WAKINGMOON"
+  ],
+  "events": [
+    {
+      "kind": "version",
+      "version": "4.0",
+      "at": "2026-12-22T03:00:00.000Z",
+      "mirror": "calendar"
+    }
+  ],
+  "pickups": [
+    {
+      "source": "https://wutheringwaves.kurogames.com/en/main/news/detail/5830",
+      "server": true,
+      "characters": [
+        {
+          "names": {
+            "en": "Yangyang: Xuanling",
+            "ja": "秧秧・玄翎",
+            "zh": "秧秧・玄翎",
+            "ko": "양양 · 현령"
+          },
+          "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/eo5beajldj5ct7edf2-1795662787982.jpg",
+          "face": [
+            0.707,
+            0.287,
+            0.061
+          ]
+        },
+        {
+          "names": {
+            "en": "Suisui",
+            "ja": "穂穂",
+            "zh": "穗穗",
+            "ko": "수수"
+          },
+          "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/4ox5nkxuwxde3fg0m1-1795662980719.jpg",
+          "face": [
+            0.625,
+            0.3,
+            0.06
+          ]
+        },
+        {
+          "names": {
+            "en": "Hiyuki",
+            "ja": "緋雪",
+            "zh": "绯雪",
+            "ko": "히유키"
+          },
+          "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1795622400000/0izz5dz8pdy6temu4z-1795663121527.jpg",
+          "face": [
+            0.64,
+            0.506,
+            0.048
+          ]
+        }
+      ],
+      "starts": "2026-12-03T10:00:00+08:00",
+      "ends": "2026-12-21T12:00:00+08:00"
+    }
+  ],
+  "snapshot": "2026-12-14T07:25:24.359Z",
+  "health": {
+    "codes": {
+      "state": "ok",
+      "checked": "2026-12-15T02:55:55.759Z",
+      "good": "2026-12-15T02:55:55.759Z"
+    },
+    "livestream": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    },
+    "version": {
+      "state": "ok",
+      "checked": "2026-12-15T02:55:55.759Z",
+      "good": "2026-12-15T02:55:55.759Z"
+    },
+    "current": {
+      "state": "ok",
+      "checked": "2026-12-14T12:41:04.541Z",
+      "good": "2026-12-14T12:41:04.541Z"
+    },
+    "next": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    }
+  }
+}

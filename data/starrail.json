@@ -1,0 +1,211 @@
+{
+  "codes": [
+    {
+      "code": "AEONAHA",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "OMEGA",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "CREATIONNYMPH",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "FAREWELL",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "IFYOUAREREADINGTHIS",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "STARRAILGIFT",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "2026HYFXOXO",
+      "kind": "general",
+      "ends": "2026-12-17T15:59:00.000Z",
+      "mirror": "feed"
+    },
+    {
+      "code": "REDVELVETFR1",
+      "kind": "general",
+      "ends": "2026-12-17T15:59:00.000Z",
+      "mirror": "feed"
+    },
+    {
+      "code": "7B4VU9SSYEVT",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "5S6ZHRWTDNJB",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "4TKSX77Y58QK",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "CTK5DRQVT48F",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    }
+  ],
+  "expired": [
+    "2TKRKAR6YG2X",
+    "4A5DU8BBHXT3",
+    "7S4AD2X35NE3",
+    "7SLDDQTSZESF",
+    "AHABLESSYOU",
+    "BESTCOFFEEEVER",
+    "DSLSPNBREASP",
+    "HT3QMCJ9U4JB",
+    "HT4DV8SBYFTB",
+    "KA5SV3FJM7WX",
+    "LSJ9JARPZH33",
+    "MALSV2F247FP",
+    "NEVERGONNAGIVE",
+    "NEVERGONNAMAKE",
+    "NS4DU8AAGXBP",
+    "NSJR3B97ZZ5X",
+    "PEARLAPPRAISE",
+    "RT4BPNA8FBS3",
+    "STARRAILFATE2026",
+    "SUNSWEPTROBIN",
+    "WA4AV2F24PYX",
+    "WAK84U29VLYP",
+    "WAVEFLAIRSTYLE",
+    "XTJ9MV38DL3X",
+    "YAJQ2TR6ZY2P"
+  ],
+  "events": [
+    {
+      "kind": "version",
+      "version": "4.8",
+      "at": "2026-12-22T22:00:00.000Z",
+      "mirror": "calendar"
+    }
+  ],
+  "pickups": [
+    {
+      "source": "https://www.hoyolab.com/article/47618004",
+      "server": true,
+      "characters": [
+        {
+          "names": {
+            "en": "Aeon ★ Aha",
+            "ko": "에이언즈★아하",
+            "ja": "星神★アッハ",
+            "zh": "星神★阿哈"
+          },
+          "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/991dadd2cc3eadfd9828ae1d95fcf76a_404950008279523553.png",
+          "face": [
+            0.252,
+            0.403,
+            0.155
+          ]
+        }
+      ],
+      "observed": "2026-12-14T00:00:00+09:00",
+      "ends": "2026-12-22T15:00:00+08:00"
+    },
+    {
+      "source": "https://www.hoyolab.com/article/47618004",
+      "server": true,
+      "characters": [
+        {
+          "names": {
+            "en": "Acheron",
+            "ko": "아케론",
+            "ja": "黄泉",
+            "zh": "黄泉"
+          },
+          "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/78a2caf77da49156fdb1d57fd92c89d7_3774998509792241196.jpg",
+          "face": [
+            0.16,
+            0.657,
+            0.096
+          ]
+        },
+        {
+          "names": {
+            "en": "Dan Heng • Imbibitor Lunae",
+            "ko": "단항·음월",
+            "ja": "丹恒・飲月",
+            "zh": "丹恒•饮月"
+          },
+          "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/78a2caf77da49156fdb1d57fd92c89d7_3774998509792241196.jpg",
+          "face": [
+            0.43,
+            0.651,
+            0.095
+          ]
+        },
+        {
+          "names": {
+            "en": "Jing Yuan",
+            "ko": "경원",
+            "ja": "景元",
+            "zh": "景元"
+          },
+          "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/78a2caf77da49156fdb1d57fd92c89d7_3774998509792241196.jpg",
+          "face": [
+            0.703,
+            0.656,
+            0.098
+          ]
+        }
+      ],
+      "starts": "2026-12-02T12:00:00+08:00",
+      "ends": "2026-12-22T15:00:00+08:00"
+    }
+  ],
+  "snapshot": "2026-12-14T07:25:24.359Z",
+  "health": {
+    "codes": {
+      "state": "ok",
+      "checked": "2026-12-15T02:55:55.759Z",
+      "good": "2026-12-15T02:55:55.759Z"
+    },
+    "livestream": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    },
+    "version": {
+      "state": "ok",
+      "checked": "2026-12-15T02:55:55.759Z",
+      "good": "2026-12-15T02:55:55.759Z"
+    },
+    "current": {
+      "state": "ok",
+      "checked": "2026-12-14T12:41:04.541Z",
+      "good": "2026-12-14T12:41:04.541Z"
+    },
+    "next": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    }
+  }
+}

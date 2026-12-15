@@ -1,0 +1,143 @@
+{
+  "codes": [
+    {
+      "code": "SILVERPALACE1214",
+      "kind": "general",
+      "starts": "2026-12-14T12:00:00+09:00",
+      "ends": "2026-12-21T23:59:00+08:00"
+    },
+    {
+      "code": "SP1214",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "SP777",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "SP888",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "SILVERGIFT",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "JPOOH",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    }
+  ],
+  "expired": [
+    "SILVERPALACESPB"
+  ],
+  "events": [
+    {
+      "kind": "version",
+      "launch": true,
+      "version": "1.0",
+      "at": "2026-12-14T12:00:00+09:00",
+      "source": "https://silverpalace.elementagames.com/en-us/news?id=120"
+    }
+  ],
+  "pickups": [
+    {
+      "source": "https://silverpalace.elementagames.com/en-us/newsDetail?id=256",
+      "server": true,
+      "globalStart": true,
+      "starts": "2026-12-14T12:00:00+09:00",
+      "ends": "2027-01-04T04:00:00.000Z",
+      "characters": [
+        {
+          "names": {
+            "en": "Cinderella",
+            "ko": "신데렐라",
+            "ja": "「シンデレラ」",
+            "zh": "“灰姑娘”"
+          },
+          "image": "https://silverpalace.elementagames.com/_nuxt/char_avatar_4.DmxszYUP.png"
+        },
+        {
+          "names": {
+            "en": "Bentham",
+            "ko": "벤담",
+            "ja": "ベリンダ",
+            "zh": "边沁"
+          },
+          "image": "https://silverpalace.elementagames.com/_nuxt/char_avatar_11.mUa5Ow0l.png"
+        },
+        {
+          "names": {
+            "en": "Argos",
+            "ko": "아르고스",
+            "ja": "アーガス",
+            "zh": "尔阁"
+          },
+          "image": "https://silverpalace.elementagames.com/_nuxt/char_avatar_3.BuJVHaW_.png"
+        },
+        {
+          "names": {
+            "en": "Firtho",
+            "ko": "퍼소",
+            "ja": "ファソ",
+            "zh": "法索"
+          },
+          "image": "https://silverpalace.elementagames.com/_nuxt/char_avatar_6.D1huW33M.png"
+        }
+      ]
+    },
+    {
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=210",
+      "server": true,
+      "startDay": "2027-01-04",
+      "starts": "2027-01-04T00:00:00+08:00",
+      "reviewBy": "2027-01-05T00:00:00+08:00",
+      "characters": [
+        {
+          "names": {
+            "en": "Red Rose",
+            "ko": "붉은 장미",
+            "ja": "レッドローズ",
+            "zh": "红蔷薇"
+          },
+          "image": "https://silverpalace.elementagames.com/_nuxt/char_avatar_8.DxzG8jvh.png"
+        }
+      ]
+    }
+  ],
+  "snapshot": "2026-12-15T02:55:55.759Z",
+  "health": {
+    "codes": {
+      "state": "ok",
+      "checked": "2026-12-15T02:55:55.759Z",
+      "good": "2026-12-15T02:55:55.759Z"
+    },
+    "livestream": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    },
+    "version": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    },
+    "current": {
+      "state": "ok",
+      "checked": "2026-12-14T12:41:04.541Z",
+      "good": "2026-12-14T12:41:04.541Z"
+    },
+    "next": {
+      "state": "ok",
+      "checked": "2026-12-14T12:41:04.541Z",
+      "good": "2026-12-14T12:41:04.541Z"
+    }
+  }
+}

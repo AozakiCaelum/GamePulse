@@ -1,0 +1,90 @@
+{
+  "codes": [],
+  "expired": [
+    "BLACKBIRDHERE",
+    "BLACKBIRDINNTE",
+    "CALLELYMS",
+    "COMEBACK",
+    "CRAZYPUKALAND",
+    "EXENORESPONSE",
+    "FINALE1223",
+    "HIOLDFRIEND",
+    "INVALIDNUMBER",
+    "NTEGIFT",
+    "NTEMUSOU",
+    "NTENIGHT1021",
+    "RVROMANCE",
+    "WONDERLOGGIFT"
+  ],
+  "events": [
+    {
+      "kind": "version",
+      "version": "1.6",
+      "at": "2026-12-23T03:00:00.000Z",
+      "mirror": "calendar"
+    }
+  ],
+  "pickups": [
+    {
+      "source": "https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html",
+      "server": false,
+      "characters": [
+        {
+          "names": {
+            "en": "Exe",
+            "ko": "Exe",
+            "ja": "Exe",
+            "zh": "Exe"
+          },
+          "image": "https://nte.perfectworld.com/public/images/main261202/role-poster-exe.png",
+          "face": [
+            0.696,
+            0.278,
+            0.151
+          ]
+        },
+        {
+          "names": {
+            "en": "Chaos",
+            "ko": "카오스",
+            "ja": "カオス",
+            "zh": "卡厄斯"
+          },
+          "image": "https://nte.perfectworld.com/public/images/main260618/role-poster-ka.jpg",
+          "face": [
+            0.721,
+            0.265,
+            0.139
+          ]
+        }
+      ],
+      "observed": "2026-12-14T00:00:00+09:00",
+      "ends": "2026-12-23T06:00:00+08:00"
+    }
+  ],
+  "snapshot": "2026-12-14T12:41:04.541Z",
+  "health": {
+    "codes": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    },
+    "livestream": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    },
+    "version": {
+      "state": "ok",
+      "checked": "2026-12-15T02:55:55.759Z",
+      "good": "2026-12-15T02:55:55.759Z"
+    },
+    "current": {
+      "state": "ok",
+      "checked": "2026-12-14T12:41:04.541Z",
+      "good": "2026-12-14T12:41:04.541Z"
+    },
+    "next": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    }
+  }
+}

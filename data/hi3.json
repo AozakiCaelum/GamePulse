@@ -1,0 +1,124 @@
+{
+  "codes": [
+    {
+      "code": "SEEYOU2027",
+      "kind": "general",
+      "ends": "2027-01-06T16:00:00.000Z",
+      "mirror": "feed"
+    },
+    {
+      "code": "N61QCLK6JK",
+      "kind": "general",
+      "ends": "2027-01-06T15:59:00.000Z",
+      "mirror": "feed"
+    },
+    {
+      "code": "L3SRL2HW5K",
+      "kind": "general",
+      "ends": "2026-12-29T15:59:00.000Z",
+      "mirror": "feed"
+    },
+    {
+      "code": "SPECIALTREATS",
+      "kind": "general",
+      "ends": "2026-12-23T15:59:00.000Z",
+      "mirror": "feed"
+    },
+    {
+      "code": "FLAVOR1",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "FLAVOR2",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "FLAVOR3",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    },
+    {
+      "code": "FLAVOR4",
+      "kind": "general",
+      "ends": null,
+      "mirror": "feed"
+    }
+  ],
+  "expired": [
+    "BV8FVTZX6K",
+    "GODENTROPY",
+    "KS58QWGR8W",
+    "LBWY2YI5V4",
+    "NCU83WRBF2",
+    "QPAS261QC8",
+    "QUBP3NCYI3",
+    "TIMEALBUM",
+    "TOSENADINA",
+    "ZBL0W0QI8T"
+  ],
+  "events": [
+    {
+      "kind": "version",
+      "version": "9.2",
+      "at": "2026-12-24T00:00:00.000Z",
+      "dateOnly": "2026-12-24",
+      "region": "ko",
+      "mirror": "calendar"
+    },
+    {
+      "kind": "version",
+      "version": "9.2",
+      "at": "2026-12-24T00:00:00.000Z",
+      "dateOnly": "2026-12-24",
+      "region": "ja",
+      "mirror": "calendar"
+    },
+    {
+      "kind": "version",
+      "version": "9.2",
+      "at": "2026-12-24T00:00:00.000Z",
+      "dateOnly": "2026-12-24",
+      "region": "en",
+      "mirror": "calendar"
+    },
+    {
+      "kind": "version",
+      "version": "9.3",
+      "at": "2027-01-28T00:00:00.000Z",
+      "dateOnly": "2027-01-28",
+      "region": "zh",
+      "mirror": "calendar"
+    }
+  ],
+  "pickups": [],
+  "snapshot": "2026-12-14T12:41:04.541Z",
+  "health": {
+    "codes": {
+      "state": "ok",
+      "checked": "2026-12-15T02:55:55.759Z",
+      "good": "2026-12-15T02:55:55.759Z"
+    },
+    "livestream": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    },
+    "version": {
+      "state": "ok",
+      "checked": "2026-12-15T02:55:55.759Z",
+      "good": "2026-12-15T02:55:55.759Z"
+    },
+    "current": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    },
+    "next": {
+      "state": "unknown",
+      "checked": "2026-12-15T02:55:55.759Z"
+    }
+  }
+}

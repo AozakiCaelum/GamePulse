@@ -1,0 +1,55 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtemp,rm,readFile,cp,writeFile} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {spawnSync} from 'node:child_process';
+const source=new URL('../',import.meta.url);
+test('Remote origin applies only to the generated build. Invalid and insecure paths are rejected',async t=>{
+  const cwd=await mkdtemp(join(tmpdir(),'gamepulse-'));
+  t.after(()=>rm(cwd,{recursive:true,force:true}));
+  await cp(new URL('extension/',source),join(cwd,'extension'),{recursive:true});
+  const run=input=>spawnSync(process.execPath,[fileURLToPath(new URL('tools/prepare-remote.mjs',source)),input],{cwd});
+  for(const url of ['http://example.test/data/','https://a@b.test/','https://example.test/abc','https://example.test/?a=2'])
+    assert.notEqual(run(url).status,0);
+  assert.equal(run('https://example.test/test/data/').status,0);
+  const result=JSON.parse(await readFile(join(cwd,'build/remote-extension/manifest.json')));
+  const original=JSON.parse(await readFile(join(cwd,'extension/manifest.json')));
+  assert.deepEqual(result.host_permissions,[...original.host_permissions,'https://example.test/*']);
+  assert.match(result.content_security_policy.extension_pages,/connect-src 'self' https:\/\/example.test /);
+  assert.match(result.content_security_policy.extension_pages,/script-src 'self';/);
+  assert.match(String(await readFile(join(cwd,'build/remote-extension/src/feed-config.js'))),/example.test\/test\/data\//);
+  assert.doesNotMatch(String(await readFile(join(cwd,'extension/src/feed-config.js'))),/example.test/);
+});
+test('Build rejects an unreviewed character even on an approved official URL',async t=>{
+  const cwd=await mkdtemp(join(tmpdir(),'gamepulse-'));
+  t.after(()=>rm(cwd,{recursive:true,force:true}));
+  for(const path of ['extension','data'])await cp(new URL(path,source),join(cwd,path),{recursive:true});
+  const game=join(cwd,'data/genshin.json');
+  const data=JSON.parse(await readFile(game));
+  data.pickups[0].characters.push({names:{en:'Unannounced'}});
+  await writeFile(game,JSON.stringify(data));
+  const run=spawnSync(process.execPath,[fileURLToPath(new URL('tools/build-data.mjs',source))],{cwd});
+  assert.notEqual(run.status,0);
+  assert.match(String(run.stderr),/Official announcement must be checked/);
+});
+test('Local publication staging blocks older RC under identical manifest version, rejects a changed revision and keeps prior pages',async t=>{
+ const cwd=await mkdtemp(join(tmpdir(),'gp-stage-'));
+ t.after(()=>rm(cwd,{recursive:true,force:true}));
+ for(const p of ['extension','data','web','tools','package.json'])await cp(new URL(p,source),join(cwd,p),{recursive:true});
+ const run=()=>spawnSync(process.execPath,['tools/ready.mjs','https://example.invalid/gamepulse/'],{cwd,encoding:'utf8'});
+ const ok=run();assert.equal(ok.status,0,ok.stderr);
+ const out=join(cwd,'build/pages/public/manifest.json');
+ const old=await readFile(out,'utf8');
+ const path=join(cwd,'build/remote-extension/manifest.json');
+ const original=await readFile(path,'utf8');
+ await writeFile(path,JSON.stringify({...JSON.parse(original),version_name:'2.4.0 RC2'}));
+ assert.match(run().stderr,/Move existing/);assert.equal(await readFile(out,'utf8'),old);
+ await writeFile(path,original);
+ const f=join(cwd,'data/silver.json');
+ const data=JSON.parse(await readFile(f));data.codes=[];await writeFile(f,JSON.stringify(data));
+ assert.match(run().stderr,/same revision|Increase data/);assert.equal(await readFile(out,'utf8'),old);
+ await writeFile(join(cwd,'data/revision.json'),String(JSON.parse(old).revision+1));
+ assert.equal(run().status,0);assert.equal(JSON.parse(await readFile(out)).revision,JSON.parse(old).revision+1);
+});
