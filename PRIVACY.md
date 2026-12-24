@@ -1,6 +1,6 @@
 # 게임펄스 · GamePulse 개인정보처리방침 / プライバシーポリシー / 隐私政策 / Privacy Policy
 
-2026-12-24 · Chrome extension 2.4.0 · dev.aozaki@gmail.com
+2026-12-25 · Chrome extension 2.5.0 · dev.aozaki@gmail.com
 
 [한국어](#한국어) · [English](#english) · [日本語](#日本語) · [简体中文](#简体中文)
 
@@ -14,8 +14,8 @@
 
 | 항목 | 용도 |
 |---|---|
-| 언어, 테마, 지역과 시간대, 표시할 게임과 순서, 마지막 화면 | 화면 설정 유지 |
-| 리딤코드의 읽음·사용 표시, 확인한 웹 이벤트 | 새 소식 표시 |
+| 언어, 테마, 지역과 시간대, 게임 보기 방식, 표시할 게임과 순서, 마지막 화면 | 화면 설정 유지 |
+| 리딤코드의 읽음·사용 표시, 확인하거나 참여했다고 표시한 웹 이벤트 | 새 소식과 남은 할 일 표시 |
 | 공개 게임 데이터 사본과 직전 정상 사본 | 오프라인 표시와 복구 |
 | 출석 연동 여부, 출석 날짜·시각·횟수·결과 | 자동 출석과 중복 요청 방지 |
 | HoYoLAB ID로 만든 SHA-256 비교값 | 로그인 계정이 바뀌었는지 확인 |
@@ -46,7 +46,7 @@
 | GachaFans, Kaption, GachaFeed, Game8, Ask Petit Planet, Promi, Marisa Impact, PickupCal, HoYoverse | 공개 코드와 일정 조회 |
 | YouTube | 공식 채널의 방송 일정과 진행 여부 조회 |
 | HoYoLAB | 공개 웹 이벤트 글 조회, 연동한 게임의 출석 |
-| 게임사 이미지 서버 | 캐릭터 이미지 표시 |
+| 게임사와 YouTube의 이미지 서버 | 캐릭터 이미지 표시 |
 | 네이버 게임 라운지 (선택) | 허용한 경우 트릭컬 공지 조회 |
 | ipwho.is (선택) | 허용한 경우 접속 IP로 국가와 시간대 추정 |
 
@@ -74,8 +74,8 @@ GamePulse is an unofficial Chrome extension made by an individual developer, ind
 
 | Item | Purpose |
 |---|---|
-| Language, theme, region and time zone, visible games and order, last view | Keep your display settings |
-| Read and used marks for codes, web events you have seen | Show what is new |
+| Language, theme, region and time zone, game view, visible games and order, last view | Keep your display settings |
+| Read and used marks for codes, web events you have seen or marked as joined | Show what is new and what is left to do |
 | Copy of public game data and one previous valid copy | Offline display and recovery |
 | Check-in link state, check-in date, time, count and result | Daily check-in and preventing duplicate requests |
 | SHA-256 comparison value derived from the HoYoLAB ID | Detect that a different account is signed in |
@@ -106,7 +106,7 @@ Nothing is synced between devices. Stored values are not separately encrypted, s
 | GachaFans, Kaption, GachaFeed, Game8, Ask Petit Planet, Promi, Marisa Impact, PickupCal, HoYoverse | Read public codes and schedules |
 | YouTube | Read livestream times and live status of official channels |
 | HoYoLAB | Read public web event posts, check in for linked games |
-| Publisher image servers | Show character images |
+| Publisher and YouTube image servers | Show character images |
 | NAVER Game Lounge (optional) | Read Trickcal notices if you allow it |
 | ipwho.is (optional) | Estimate country and time zone from your IP address if you allow it |
 
@@ -134,8 +134,8 @@ Changes are published on this page. Contact: dev.aozaki@gmail.com
 
 | 項目 | 用途 |
 |---|---|
-| 言語、テーマ、地域とタイムゾーン、表示するゲームと順序、最後の画面 | 表示設定の維持 |
-| 交換コードの既読・使用済み、確認済みの Web イベント | 新着の表示 |
+| 言語、テーマ、地域とタイムゾーン、ゲームの表示方法、表示するゲームと順序、最後の画面 | 表示設定の維持 |
+| 交換コードの既読・使用済み、確認済みまたは参加済みにした Web イベント | 新着と残りの用事の表示 |
 | 公開ゲームデータの写しと直前の正常な写し | オフライン表示と復旧 |
 | チェックイン連携の有無、日付・時刻・回数・結果 | 自動チェックインと重複防止 |
 | HoYoLAB ID から作る SHA-256 照合値 | ログイン中のアカウント変更の検出 |
@@ -166,7 +166,7 @@ Changes are published on this page. Contact: dev.aozaki@gmail.com
 | GachaFans、Kaption、GachaFeed、Game8、Ask Petit Planet、Promi、Marisa Impact、PickupCal、HoYoverse | 公開コードと日程の参照 |
 | YouTube | 公式チャンネルの配信予定と配信状況の参照 |
 | HoYoLAB | 公開 Web イベント投稿の参照、連携したゲームのチェックイン |
-| ゲーム会社の画像サーバー | キャラクター画像の表示 |
+| ゲーム会社と YouTube の画像サーバー | キャラクター画像の表示 |
 | NAVER ゲームラウンジ（任意） | 許可した場合のトリッカルのお知らせ参照 |
 | ipwho.is（任意） | 許可した場合の IP による国とタイムゾーンの推定 |
 
@@ -194,8 +194,8 @@ Changes are published on this page. Contact: dev.aozaki@gmail.com
 
 | 项目 | 用途 |
 |---|---|
-| 语言、主题、地区与时区、显示的游戏及顺序、上次查看的页面 | 保留显示设置 |
-| 兑换码的已读和已使用标记、已查看的网页活动 | 提示新内容 |
+| 语言、主题、地区与时区、游戏显示方式、显示的游戏及顺序、上次查看的页面 | 保留显示设置 |
+| 兑换码的已读和已使用标记、已查看或标记为已参加的网页活动 | 提示新内容和待办事项 |
 | 公开游戏数据的副本及上一份有效副本 | 离线显示与恢复 |
 | 签到关联状态、签到日期、时间、次数和结果 | 自动签到并避免重复请求 |
 | 由 HoYoLAB ID 生成的 SHA-256 比对值 | 检测登录账号是否变更 |
@@ -226,7 +226,7 @@ Changes are published on this page. Contact: dev.aozaki@gmail.com
 | GachaFans、Kaption、GachaFeed、Game8、Ask Petit Planet、Promi、Marisa Impact、PickupCal、HoYoverse | 读取公开的兑换码和日程 |
 | YouTube | 读取官方频道的直播时间和直播状态 |
 | HoYoLAB | 读取公开的网页活动帖子，为已关联的游戏签到 |
-| 游戏公司的图片服务器 | 显示角色图片 |
+| 游戏公司和 YouTube 的图片服务器 | 显示角色图片 |
 | NAVER 游戏论坛（可选） | 在您允许后读取公告 |
 | ipwho.is（可选） | 在您允许后根据 IP 推测国家和时区 |
 
