@@ -1,6 +1,6 @@
 # 게임펄스 · GamePulse 개인정보처리방침 / プライバシーポリシー / 隐私政策 / Privacy Policy
 
-2026-12-25 · Chrome extension 2.6.0 · dev.aozaki@gmail.com
+2026-12-26 · Chrome extension 2.7.0 · dev.aozaki@gmail.com
 
 [한국어](#한국어) · [English](#english) · [日本語](#日本語) · [简体中文](#简体中文)
 
@@ -15,14 +15,14 @@
 | 항목 | 용도 |
 |---|---|
 | 언어, 테마, 지역과 시간대, 게임 보기 방식, 표시할 게임과 순서, 마지막 화면 | 화면 설정 유지 |
-| 리딤코드의 읽음·사용 표시, 확인하거나 참여했다고 표시한 웹 이벤트 | 새 소식과 남은 할 일 표시 |
+| 리딤코드를 찾은 시각과 사용 표시, 확인하거나 참여했다고 표시한 웹 이벤트 | 새 소식과 남은 할 일 표시 |
 | 공개 게임 데이터 사본과 직전 정상 사본 | 오프라인 표시와 복구 |
 | 출석 연동 여부, 출석 날짜·시각·횟수·결과 | 자동 출석과 중복 요청 방지 |
 | HoYoLAB ID로 만든 SHA-256 비교값 | 로그인 계정이 바뀌었는지 확인 |
 | 게임펄스 웹 연동 여부와 마지막으로 맞춘 시각(연동한 경우만) | 연동 유지 |
 | 트릭컬 회원번호(직접 저장한 경우만) | 복사와 쿠폰 자동 입력 |
 
-기기 간에 동기화하지 않습니다. 저장값은 별도로 암호화하지 않으므로 같은 Chrome 프로필을 쓰는 사람은 볼 수 있습니다.
+확장 프로그램은 기기 간에 직접 동기화하지 않습니다. 다만 여러 기기에서 게임펄스 웹과 연동하고 웹에 같은 계정으로 로그인하면, 고른 게임과 순서는 웹 계정을 거쳐 같아질 수 있습니다. 저장값은 별도로 암호화하지 않으므로 같은 Chrome 프로필을 쓰는 사람은 볼 수 있습니다.
 
 ### HoYoLAB 출석
 
@@ -35,8 +35,8 @@
 ### 게임펄스 웹과 연동 (선택)
 
 - 같은 Chrome에서 gamepulse.fyi를 열면, 연동하지 않았어도 그 페이지는 확장 프로그램이 있는지와 버전, 연동 여부, 고른 게임 수, 사용한 코드 수를 알 수 있습니다.
-- 그 페이지에서 "맞추기"를 누른 뒤에만 고른 게임 목록과 사용한 코드 목록을 서로 맞춥니다.
-- 이 정보는 Chrome 안에서 페이지로 바로 전달됩니다. 웹에 로그인했다면 웹의 게임 목록은 [웹 개인정보처리방침](https://gamepulse.fyi/privacy)에 따라 계정에도 저장됩니다. 사용한 코드는 서버로 보내지 않습니다.
+- 그 페이지에서 "맞추기"를 누른 뒤에만 고른 게임 목록과 순서, 사용한 코드 목록, 새 코드를 세기 시작한 시각을 서로 맞춥니다. 연동한 뒤에는 한쪽에서 바꾼 내용이 다른 쪽에 바로 반영됩니다.
+- 이 정보는 Chrome 안에서 페이지로 바로 전달됩니다. 웹에 로그인했다면 웹의 게임 목록과 순서는 [웹 개인정보처리방침](https://gamepulse.fyi/privacy)에 따라 계정에도 저장됩니다. 사용한 코드는 서버로 보내지 않습니다.
 - 출석 기록, HoYoLAB 정보, 게임 UID, 트릭컬 회원번호는 전달하지 않습니다. 다른 사이트는 연결할 수 없습니다.
 - 확장 프로그램이나 웹의 설정에서 언제든 해제할 수 있습니다.
 
@@ -52,8 +52,8 @@
 | 대상 | 내용 |
 |---|---|
 | GitHub Pages (aozakicaelum.github.io) | 게임 일정 데이터 내려받기 |
-| gamepulse.fyi (Cloudflare) | 일부 게임의 공개 리딤코드 조회와 캐릭터 이미지 표시. 사용자 정보는 보내지 않음 |
-| GachaFans, Kaption, GachaFeed, Game8, Ask Petit Planet, Promi, Marisa Impact, PickupCal, HoYoverse | 공개 코드와 일정 조회 |
+| gamepulse.fyi (Cloudflare) | 공개 리딤코드 조회와 캐릭터 이미지 표시. 사용자 정보는 보내지 않음 |
+| GachaFans, Kaption, GachaFeed, Game8, Ask Petit Planet, Promi, Marisa Impact, PickupCal, HoYoverse | 공개 일정 조회와, 게임펄스 사이트에서 코드를 받지 못할 때의 공개 코드 조회 |
 | YouTube | 공식 채널의 방송 일정과 진행 여부 조회 |
 | HoYoLAB | 공개 웹 이벤트 글 조회, 연동한 게임의 출석 |
 | 게임사와 YouTube의 이미지 서버 | 캐릭터 이미지 표시 |
@@ -85,14 +85,14 @@ GamePulse is an unofficial Chrome extension made by an individual developer, ind
 | Item | Purpose |
 |---|---|
 | Language, theme, region and time zone, game view, visible games and order, last view | Keep your display settings |
-| Read and used marks for codes, web events you have seen or marked as joined | Show what is new and what is left to do |
+| When a code was found and whether you used it, web events you have seen or marked as joined | Show what is new and what is left to do |
 | Copy of public game data and one previous valid copy | Offline display and recovery |
 | Check-in link state, check-in date, time, count and result | Daily check-in and preventing duplicate requests |
 | SHA-256 comparison value derived from the HoYoLAB ID | Detect that a different account is signed in |
 | Whether the GamePulse web link is on and when it last matched, only if you link it | Keep the link |
 | Trickcal member ID, only if you save it | Copying and coupon autofill |
 
-Nothing is synced between devices. Stored values are not separately encrypted, so anyone using the same Chrome profile can see them.
+The extension itself does not sync between devices. If you link the GamePulse website on several devices and sign in there with the same account, your chosen games and their order may become the same through that account. Stored values are not separately encrypted, so anyone using the same Chrome profile can see them.
 
 ### HoYoLAB check-in
 
@@ -105,8 +105,8 @@ Nothing is synced between devices. Stored values are not separately encrypted, s
 ### GamePulse web link (optional)
 
 - When you open gamepulse.fyi in the same Chrome, that page can tell, even without a link, whether the extension is installed, its version, whether it is linked, and how many games you chose and codes you used.
-- Only after you press “Match them” on that page are the list of chosen games and the list of used codes kept the same on both.
-- The lists go straight to the page inside Chrome. If you are signed in on the site, its game list is also saved to your account under the [web privacy policy](https://gamepulse.fyi/privacy). Used codes are not sent to a server.
+- Only after you press “Match them” on that page are the chosen games and their order, the list of used codes and the time from which codes count as new kept the same on both. After that, a change on one side shows on the other right away.
+- The lists go straight to the page inside Chrome. If you are signed in on the site, its game list and order are also saved to your account under the [web privacy policy](https://gamepulse.fyi/privacy). Used codes are not sent to a server.
 - Check-in records, HoYoLAB details, game UIDs and the Trickcal member ID are never handed over. No other site can connect.
 - You can end the link at any time in the settings of the extension or the site.
 
@@ -122,8 +122,8 @@ Nothing is synced between devices. Stored values are not separately encrypted, s
 | Service | Purpose |
 |---|---|
 | GitHub Pages (aozakicaelum.github.io) | Download game schedule data |
-| gamepulse.fyi (Cloudflare) | Read public redeem codes for some games and show character images. Nothing about you is sent |
-| GachaFans, Kaption, GachaFeed, Game8, Ask Petit Planet, Promi, Marisa Impact, PickupCal, HoYoverse | Read public codes and schedules |
+| gamepulse.fyi (Cloudflare) | Read public redeem codes and show character images. Nothing about you is sent |
+| GachaFans, Kaption, GachaFeed, Game8, Ask Petit Planet, Promi, Marisa Impact, PickupCal, HoYoverse | Read public schedules, and public codes when the GamePulse site gives none |
 | YouTube | Read livestream times and live status of official channels |
 | HoYoLAB | Read public web event posts, check in for linked games |
 | Publisher and YouTube image servers | Show character images |
@@ -155,14 +155,14 @@ Changes are published on this page. Contact: dev.aozaki@gmail.com
 | 項目 | 用途 |
 |---|---|
 | 言語、テーマ、地域とタイムゾーン、ゲームの表示方法、表示するゲームと順序、最後の画面 | 表示設定の維持 |
-| 交換コードの既読・使用済み、確認済みまたは参加済みにした Web イベント | 新着と残りの用事の表示 |
+| 交換コードを見つけた時刻と使用済みの印、確認済みまたは参加済みにした Web イベント | 新着と残りの用事の表示 |
 | 公開ゲームデータの写しと直前の正常な写し | オフライン表示と復旧 |
 | チェックイン連携の有無、日付・時刻・回数・結果 | 自動チェックインと重複防止 |
 | HoYoLAB ID から作る SHA-256 照合値 | ログイン中のアカウント変更の検出 |
 | GamePulse Web との連携の有無と最後に揃えた時刻（連携した場合のみ） | 連携の維持 |
 | トリッカルの会員番号（保存した場合のみ） | コピーとクーポンの自動入力 |
 
-端末間の同期は行いません。保存値は個別に暗号化しないため、同じ Chrome プロフィールの利用者は閲覧できます。
+拡張機能が端末間で直接同期することはありません。ただし、複数の端末で GamePulse Web と連携し、Web に同じアカウントでログインすると、選択したゲームと並び順が Web のアカウントを通じて同じになることがあります。保存値は個別に暗号化しないため、同じ Chrome プロフィールの利用者は閲覧できます。
 
 ### HoYoLAB チェックイン
 
@@ -175,8 +175,8 @@ Changes are published on this page. Contact: dev.aozaki@gmail.com
 ### GamePulse Web との連携（任意）
 
 - 同じ Chrome で gamepulse.fyi を開くと、連携していなくても、そのページは拡張機能の有無とバージョン、連携の有無、選択したゲーム数、使用済みコード数を確認できます。
-- そのページで「揃える」を押した後にのみ、選択したゲームと使用済みコードの一覧を互いに揃えます。
-- 情報は Chrome 内でページに直接渡されます。Web にログインしている場合、Web のゲーム一覧は [Web のプライバシーポリシー](https://gamepulse.fyi/privacy)に従ってアカウントにも保存されます。使用済みコードはサーバーに送信しません。
+- そのページで「揃える」を押した後にのみ、選択したゲームとその並び順、使用済みコードの一覧、新着として数え始めた時刻を互いに揃えます。連携後は、片方での変更がもう片方にすぐ反映されます。
+- 情報は Chrome 内でページに直接渡されます。Web にログインしている場合、Web のゲーム一覧と並び順は [Web のプライバシーポリシー](https://gamepulse.fyi/privacy)に従ってアカウントにも保存されます。使用済みコードはサーバーに送信しません。
 - チェックインの記録、HoYoLAB の情報、ゲーム UID、トリッカルの会員番号は渡しません。他のサイトは接続できません。
 - 拡張機能または Web の設定でいつでも解除できます。
 
@@ -192,8 +192,8 @@ Changes are published on this page. Contact: dev.aozaki@gmail.com
 | 接続先 | 内容 |
 |---|---|
 | GitHub Pages (aozakicaelum.github.io) | ゲーム日程データの取得 |
-| gamepulse.fyi (Cloudflare) | 一部ゲームの公開コードの参照とキャラクター画像の表示。利用者の情報は送信しない |
-| GachaFans、Kaption、GachaFeed、Game8、Ask Petit Planet、Promi、Marisa Impact、PickupCal、HoYoverse | 公開コードと日程の参照 |
+| gamepulse.fyi (Cloudflare) | 公開コードの参照とキャラクター画像の表示。利用者の情報は送信しない |
+| GachaFans、Kaption、GachaFeed、Game8、Ask Petit Planet、Promi、Marisa Impact、PickupCal、HoYoverse | 公開日程の参照と、GamePulse のサイトからコードを取得できない場合の公開コードの参照 |
 | YouTube | 公式チャンネルの配信予定と配信状況の参照 |
 | HoYoLAB | 公開 Web イベント投稿の参照、連携したゲームのチェックイン |
 | ゲーム会社と YouTube の画像サーバー | キャラクター画像の表示 |
@@ -225,14 +225,14 @@ Changes are published on this page. Contact: dev.aozaki@gmail.com
 | 项目 | 用途 |
 |---|---|
 | 语言、主题、地区与时区、游戏显示方式、显示的游戏及顺序、上次查看的页面 | 保留显示设置 |
-| 兑换码的已读和已使用标记、已查看或标记为已参加的网页活动 | 提示新内容和待办事项 |
+| 发现兑换码的时间和已使用标记、已查看或标记为已参加的网页活动 | 提示新内容和待办事项 |
 | 公开游戏数据的副本及上一份有效副本 | 离线显示与恢复 |
 | 签到关联状态、签到日期、时间、次数和结果 | 自动签到并避免重复请求 |
 | 由 HoYoLAB ID 生成的 SHA-256 比对值 | 检测登录账号是否变更 |
 | 是否已与 GamePulse 网页版同步及最近同步时间（仅在同步后） | 保持同步 |
 | 嘟嘟脸恶作剧会员编号（仅在您保存时） | 复制和自动填写优惠码 |
 
-不会在设备之间同步。保存的内容未单独加密，使用同一 Chrome 个人资料的人可以查看。
+扩展程序本身不会在设备之间同步。但如果您在多台设备上与 GamePulse 网页版同步，并以同一账号登录网页版，所选游戏及其顺序可能会通过该账号变得一致。保存的内容未单独加密，使用同一 Chrome 个人资料的人可以查看。
 
 ### HoYoLAB 签到
 
@@ -245,8 +245,8 @@ Changes are published on this page. Contact: dev.aozaki@gmail.com
 ### 与 GamePulse 网页版同步（可选）
 
 - 在同一 Chrome 中打开 gamepulse.fyi 时，即使未同步，该页面也能得知是否安装了扩展程序、其版本、是否已同步、所选游戏数量和已使用的兑换码数量。
-- 只有在该页面点击“同步”后，双方才会同步所选游戏列表和已使用的兑换码列表。
-- 信息在 Chrome 内直接传给该页面。若您已登录网页版，网页版的游戏列表也会按照[网页版隐私政策](https://gamepulse.fyi/privacy)保存到账号。已使用的兑换码不会发送到服务器。
+- 只有在该页面点击“同步”后，双方才会同步所选游戏及其顺序、已使用的兑换码列表，以及开始计算新兑换码的时间。同步后，一方的更改会立即反映到另一方。
+- 信息在 Chrome 内直接传给该页面。若您已登录网页版，网页版的游戏列表和顺序也会按照[网页版隐私政策](https://gamepulse.fyi/privacy)保存到账号。已使用的兑换码不会发送到服务器。
 - 不会传递签到记录、HoYoLAB 信息、游戏 UID 或嘟嘟脸会员编号。其他网站无法连接。
 - 可随时在扩展程序或网页版的设置中取消。
 
@@ -262,8 +262,8 @@ Changes are published on this page. Contact: dev.aozaki@gmail.com
 | 服务 | 内容 |
 |---|---|
 | GitHub Pages (aozakicaelum.github.io) | 下载游戏日程数据 |
-| gamepulse.fyi (Cloudflare) | 查询部分游戏的公开兑换码并显示角色图片，不发送用户信息 |
-| GachaFans、Kaption、GachaFeed、Game8、Ask Petit Planet、Promi、Marisa Impact、PickupCal、HoYoverse | 读取公开的兑换码和日程 |
+| gamepulse.fyi (Cloudflare) | 查询公开兑换码并显示角色图片，不发送用户信息 |
+| GachaFans、Kaption、GachaFeed、Game8、Ask Petit Planet、Promi、Marisa Impact、PickupCal、HoYoverse | 读取公开的日程，以及在无法从 GamePulse 网站获取兑换码时读取公开的兑换码 |
 | YouTube | 读取官方频道的直播时间和直播状态 |
 | HoYoLAB | 读取公开的网页活动帖子，为已关联的游戏签到 |
 | 游戏公司和 YouTube 的图片服务器 | 显示角色图片 |
